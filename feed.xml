@@ -8,6 +8,24 @@
     <language>en-us</language>
     <atom:link href="https://evolutionnews.net/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Federal science monitor collection</title>
+      <link>https://evolutionnews.net/monitors/federal/</link>
+      <guid isPermaLink="true">https://evolutionnews.net/monitors/federal/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:48:06 +0000</pubDate>
+      <category>Federal monitor</category>
+      <category>Collection</category>
+      <description>Browse federal science-monitor editions and the developing collection of topics.</description>
+    </item>
+    <item>
+      <title>Vaccines and public health collection</title>
+      <link>https://evolutionnews.net/monitors/topics/vaccines/</link>
+      <guid isPermaLink="true">https://evolutionnews.net/monitors/topics/vaccines/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:48:06 +0000</pubDate>
+      <category>Federal monitor</category>
+      <category>Collection</category>
+      <description>Explore related federal vaccine and measles reporting, oversight, and an evidence docket across editions.</description>
+    </item>
+    <item>
       <title>Interim federal monitor: Congress passes environmental permitting overhaul</title>
       <link>https://evolutionnews.net/briefings/federal/2026-12-01-permitting/</link>
       <guid isPermaLink="true">https://evolutionnews.net/briefings/federal/2026-12-01-permitting/</guid>

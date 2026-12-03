@@ -43,7 +43,13 @@
     }
     const updated = document.getElementById('tracker-updated');
     const generated = new Date(data.generated_at);
-    if (updated && Number.isFinite(generated.getTime())) updated.textContent = 'Status data last refreshed: ' + format.format(generated) + '.';
+    if (updated && Number.isFinite(generated.getTime())) {
+      updated.dateTime = data.generated_at;
+      updated.textContent = new Intl.DateTimeFormat('en-US', {
+        timeZone:'America/New_York', year:'numeric', month:'long', day:'numeric',
+        hour:'numeric', minute:'2-digit', second:'2-digit', timeZoneName:'short'
+      }).format(generated);
+    }
   };
   fetch('/actions/status.json', {cache:'no-store'}).then(response => {
     if (!response.ok) throw new Error('Status data unavailable');

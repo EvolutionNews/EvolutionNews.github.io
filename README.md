@@ -32,3 +32,11 @@ Crossref abstracts when a DOI record supplies one, and records explicit
 abstract; older sources such as Muller (1918) may therefore remain without
 one. Run it for new or revised dockets before committing their HTML, JSON, and
 BibTeX artifacts.
+
+## Reader-facing site checks
+
+Run `python3 tools/check_reader_site.py` after changing the homepage, docket
+catalog, reports, collections, or action tracker. It checks local links and
+anchors and compares docket and claim counts against the public JSON records.
+It complements, rather than replaces, editorial, reference, accessibility, and
+browser testing.

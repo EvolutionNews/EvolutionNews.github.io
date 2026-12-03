@@ -28,8 +28,8 @@
   "counts": {
     "claims_extracted": 18,
     "primary_source_records": 2,
-    "research_sources": 15,
-    "doi_linked_records": 15,
+    "research_sources": 18,
+    "doi_linked_records": 18,
     "open_access_links": 7
   },
   "tags": [

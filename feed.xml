@@ -7,6 +7,24 @@
     <description>New monitor publications and evidence dockets, substantive follow-ups, and corrections. Initial entries cover the federal monitor; older dockets are not backfilled.</description>
     <language>en-us</language>
     <atom:link href="https://evolutionnews.net/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Actions and deadlines: public comments and meetings</title>
+      <link>https://evolutionnews.net/actions/</link>
+      <guid isPermaLink="true">https://evolutionnews.net/actions/</guid>
+      <pubDate>Thu, 03 Dec 2026 03:48:35 +0000</pubDate>
+      <category>Public participation</category>
+      <category>Update</category>
+      <description>Selected source-linked public comment opportunities and meetings, with dates, last-checked information and links to official notices.</description>
+    </item>
+    <item>
+      <title>Evidence dockets: plain-language takeaways and topic filters</title>
+      <link>https://evolutionnews.net/dockets/#find-dockets</link>
+      <guid isPermaLink="true">https://evolutionnews.net/dockets/#find-dockets</guid>
+      <pubDate>Thu, 03 Dec 2026 03:48:35 +0000</pubDate>
+      <category>Evidence dockets</category>
+      <category>Update</category>
+      <description>Read new key takeaways and find dockets by topic, source type, review status or search terms.</description>
+    </item>
     <item><title>Florida science monitor: revised standards and Stanton coal order</title><link>https://evolutionnews.net/briefings/florida/2026-12-02/</link><guid isPermaLink="true">https://evolutionnews.net/briefings/florida/2026-12-02/</guid><pubDate>Thu, 03 Dec 2026 03:32:03 +0000</pubDate><category>Florida monitor</category><category>Publication</category><description>Evolution and climate in Florida’s proposed standards and the federal order for Stanton Unit 1.</description></item>
     <item><title>Michigan science monitor: Line 5, PFOS and environmental review</title><link>https://evolutionnews.net/briefings/michigan/2026-12-02/</link><guid isPermaLink="true">https://evolutionnews.net/briefings/michigan/2026-12-02/</guid><pubDate>Thu, 03 Dec 2026 03:32:03 +0000</pubDate><category>Michigan monitor</category><category>Publication</category><description>A Tribal lawsuit, fish advisories, coal-plant orders and Ottawa National Forest review.</description></item>
     <item>

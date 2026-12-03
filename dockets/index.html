@@ -6,6 +6,16 @@
   <title>Docket Index - EvolutionNews.net</title>
   <meta name="description" content="Public evidence docket index for antievolution and science-denial claims.">
   <link rel="stylesheet" href="/assets/theme.css">
+  <style>
+    .docket-filters {display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;align-items:end;padding:1rem;background:var(--surface-soft,#f4f2ee);border:1px solid var(--line,#ccc)}
+    .docket-filters[hidden] {display:none}
+    .docket-filters label {display:block;font-weight:700;margin-bottom:.35rem}
+    .docket-filters input,.docket-filters select {box-sizing:border-box;width:100%;min-height:2.75rem;padding:.5rem;font:inherit;color:inherit;background:#fff;border:1px solid #777;border-radius:.25rem}
+    .docket-filters button {cursor:pointer;min-height:2.75rem;font:inherit}
+    .docket-filters :focus-visible {outline:3px solid #174d80;outline-offset:2px}
+    [data-docket][hidden],[data-filter-group][hidden] {display:none}
+  </style>
+  <script defer src="/dockets/filters.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,6 +28,8 @@
       <nav class="top-nav" aria-label="Primary navigation">
         <a href="/">Home</a>
         <a href="/dockets/" aria-current="page">Dockets</a>
+        <a href="/#monitors">Monitor publications</a>
+        <a href="/actions/">Actions and deadlines</a><a href="/methods/">How we work</a><a href="/feed.xml">RSS feed</a>
         <a href="#organization">Organization</a>
       </nav>
     </header>
@@ -27,91 +39,97 @@
         <div class="hero-copy">
           <p class="eyebrow">Docket index</p>
           <h1>Published evidence dockets</h1>
-          <p class="lede">Public dockets expose the reviewable parts of the work: claim summaries, source links, related TalkOrigins material, citation verification, and open-access availability. Raw captures, full translations, and private review caches remain outside the public site.</p>
+          <p class="lede">An evidence docket examines a source’s claims and links to relevant evidence. Browse by topic or source to see what the evidence supports and what remains under review.</p>
         </div>
         <aside class="dossier">
           <p class="eyebrow">Current count</p>
           <dl>
             <div><dt>Dockets</dt><dd>6 public dockets</dd></div>
-            <div><dt>Claims</dt><dd>78 public claim records</dd></div>
-            <div><dt>Primary source records</dt><dd>7</dd></div>
-            <div><dt>Review state</dt><dd>Public summaries</dd></div>
+            <div><dt>Claims</dt><dd>79 public claim records</dd></div>
+
+            <div><dt>Review state</dt><dd>Needs editorial review</dd></div>
           </dl>
         </aside>
       </section>
 
-      <section class="section" id="organization">
-        <div class="section-header">
-          <div>
-            <p class="eyebrow">Catalog organization</p>
-            <h2>Source type first, claim domain second</h2>
-          </div>
-        </div>
-        <div class="grid">
-          <article class="panel"><h3>Articles and essays</h3><p>Long-form source articles with claim extraction, translation or capture boundaries, and citation audits.</p></article>
-          <article class="panel"><h3>Broadcasts and public statements</h3><p>Interviews, videos, and speeches with diarist-mode records, time-coded claim maps, and source verification.</p></article>
-          <article class="panel"><h3>Shared metadata</h3><p>Every docket carries a stable ID, source date, review state, claim count, topical tags, and a JSON summary.</p></article>
-        </div>
+
+
+
+      <section class="section" id="find-dockets" aria-labelledby="find-dockets-heading">
+        <div class="section-header"><div><p class="eyebrow">Find evidence</p><h2 id="find-dockets-heading">Search the dockets</h2><p>Search docket titles and summaries, or narrow the list using the filters.</p></div></div>
+        <form id="docket-filters" class="docket-filters" role="search" hidden>
+          <div><label for="docket-search">Search</label><input id="docket-search" type="search" autocomplete="off" placeholder="For example, flagellum or vaccines"></div>
+          <div><label for="docket-topic">Topic</label><select id="docket-topic"><option value="">All topics</option><option value="evolution">Evolution</option><option value="complexity">Molecular complexity</option><option value="flagellum">Bacterial flagellum</option><option value="vaccines">Vaccines</option><option value="public-health">Public health</option><option value="climate">Climate and Earth history</option><option value="archaeology">Archaeology</option></select></div>
+          <div><label for="docket-source">Source type</label><select id="docket-source"><option value="">All sources</option><option value="article">Article or essay</option><option value="podcast">Podcast</option><option value="interview">Interview</option></select></div>
+          <div><label for="docket-state">Review status</label><select id="docket-state"><option value="">All statuses</option><option value="summary">Public summary, needs editorial review</option><option value="draft">Public draft, needs editorial review</option></select></div>
+          <button class="button-link secondary" type="reset">Clear filters</button>
+        </form>
+        <p id="docket-results" role="status" aria-live="polite"></p>
+        <noscript><p>Search and filters require JavaScript. All dockets are listed below.</p></noscript>
       </section>
 
-      <section class="section">
+      <section class="section" data-filter-group>
         <div class="section-header">
           <div>
             <p class="eyebrow">Articles and essays</p>
             <h2>Long-form source reviews</h2>
           </div>
         </div>
-        <article class="case-file">
+        <article class="case-file" data-docket data-topics="climate earth-history archaeology" data-source="article" data-state="draft">
           <div class="case-meta">
-            <span class="badge">Public draft</span>
+            <span class="badge">Public draft · Needs editorial review</span>
             <span class="badge">Younger Dryas</span>
             <span class="badge">Paleoclimate</span>
             <span class="badge">Gish gallop</span>
           </div>
           <h2>Younger Dryas impact hypothesis: comprehensive refutation and Gish-gallop allegation</h2>
-          <p>A neutral evidence docket for Holliday et al.’s long review, the rebuttal that calls its accumulation of objections a Gish gallop, and the competing literature on impact proxies, chronology, climate forcing, archaeology, and megafaunal extinction.</p>
+          <p>A neutral evidence docket for Holliday et al.’s long review, the rebuttal that calls its accumulation of objections a “Gish gallop” (a rapid succession of claims that is difficult to answer individually), and the competing literature on impact proxies, chronology, climate forcing, archaeology, and megafaunal extinction.</p>
+          <p><strong>Key takeaway:</strong> The proposed Younger Dryas impact depends on several kinds of evidence, including the dating and interpretation of geological markers. A long critique is not automatically a “Gish gallop”: its scientific objections and the allegation about its argumentative method each need to be assessed.</p>
           <div class="button-row">
             <a class="button-link primary" href="/dockets/younger-dryas-impact-gish-gallop/">Open docket</a>
             <a class="button-link secondary" href="/dockets/younger-dryas-impact-gish-gallop/docket-summary.json">JSON summary</a>
           </div>
         </article>
-        <article class="case-file">
+        <article class="case-file" data-docket data-topics="evolution complexity flagellum" data-source="article" data-state="summary">
           <div class="case-meta">
-            <span class="badge green">Published docket</span>
+            <span class="badge">Public summary · Needs editorial review</span>
             <span class="badge">Bacterial flagellum</span>
             <span class="badge">Irreducible complexity</span>
             <span class="badge">Vitalism</span>
           </div>
           <h2>Bacterial flagellum and the question of what it is to be alive</h2>
           <p>A public evidence docket for a 2026 TantoMundo article discussing bacterial flagellar motors, chemiosmotic energy, intelligent-design arguments, and recent research on flagellar evolution.</p>
+          <p><strong>Key takeaway:</strong> Bacterial flagella are real molecular machines, but their complexity alone does not establish intelligent design. Comparisons among bacterial systems provide evidence relevant to their evolution; the precise history of the flagellum remains an active research question.</p>
           <div class="button-row">
             <a class="button-link primary" href="/dockets/bacterial-flagellum-vitalism/">Open docket</a>
             <a class="button-link secondary" href="/dockets/bacterial-flagellum-vitalism/docket-summary.json">JSON summary</a>
           </div>
         </article>
-        <article class="case-file">
+        <article class="case-file" data-docket data-topics="evolution complexity flagellum" data-source="article" data-state="summary">
           <div class="case-meta">
-            <span class="badge">Public draft</span>
+            <span class="badge">Public summary · Needs editorial review</span>
             <span class="badge">Darwin's Black Box</span>
             <span class="badge">Bacterial flagellum</span>
             <span class="badge">18 claims</span>
           </div>
           <h2>Science &amp; Culture: “Mighty Darwin Has Struck Out”</h2>
           <p>A 2026 anniversary article docket separating reception history and victory rhetoric from the evidence about ancestral flagellar complexity and irreducible-complexity claims.</p>
+          <p><strong>Key takeaway:</strong> A 2026 preprint infers a complex flagellum in an ancient bacterial ancestor. That reconstruction does not by itself establish intelligent design or rule out evolutionary precursors; the preprint’s model and the source article’s interpretation are distinct.</p>
           <div class="button-row">
             <a class="button-link primary" href="/dockets/darwins-black-box-30/">Open docket</a>
             <a class="button-link secondary" href="/dockets/darwins-black-box-30/docket-summary.json">JSON summary</a>
           </div>
         </article>
-        <article class="case-file">
+        <article class="case-file" data-docket data-topics="evolution complexity flagellum" data-source="article" data-state="summary">
           <div class="case-meta">
-            <span class="badge">Public draft</span>
+            <span class="badge">Public summary · Needs editorial review</span>
             <span class="badge">Irreducible complexity</span>
             <span class="badge">Co-option</span>
             <span class="badge">14 claims</span>
           </div>
           <h2>Bill Dembski: “Darwin's Black Box 30 Years On”</h2>
           <p>A source-linked review of Dembski's August 8, 2026 article, focusing on the distinction between an existing machine's present function and the historical functions of components recruited into it.</p>
+          <p><strong>Key takeaway:</strong> The fact that a part is necessary to a system today does not establish what that part did earlier in its history. Evolutionary explanations can involve existing components being recruited and modified for new roles, a process called co-option.</p>
           <div class="button-row">
             <a class="button-link primary" href="/dockets/darwins-black-box-30-years-on/">Open docket</a>
             <a class="button-link secondary" href="/dockets/darwins-black-box-30-years-on/docket-summary.json">JSON summary</a>
@@ -119,41 +137,56 @@
         </article>
       </section>
 
-      <section class="section">
+      <section class="section" data-filter-group>
         <div class="section-header">
           <div>
             <p class="eyebrow">Broadcasts and public statements</p>
             <h2>Time-based public claims</h2>
           </div>
         </div>
-        <article class="case-file">
+        <article class="case-file" data-docket data-topics="vaccines public-health" data-source="interview" data-state="summary">
           <div class="case-meta">
-            <span class="badge">Public docket</span>
+            <span class="badge">Public summary · Needs editorial review</span>
             <span class="badge">Vaccines</span>
             <span class="badge">Public-health claims</span>
             <span class="badge">Gish gallop</span>
           </div>
           <h2>RFK Jr. CNN interview: vaccines, COVID, and pandemic preparation</h2>
           <p>A public evidence docket for the August 2, 2026 CNN interview with Dana Bash, reviewing claims about vaccines, autism, measles, pandemic origins, and HHS preparedness.</p>
+          <p><strong>Key takeaway:</strong> Two doses of measles vaccine are highly effective, and large studies and expert reviews do not support a causal link between vaccination and autism. Claims that RSV and Lyme disease originated in laboratory research lack evidence; COVID-19’s origin remains unresolved.</p>
           <div class="button-row">
             <a class="button-link primary" href="/dockets/rfk-jr-cnn-vaccine-gish-gallop/">Open docket</a>
             <a class="button-link secondary" href="/dockets/rfk-jr-cnn-vaccine-gish-gallop/docket-summary.json">JSON summary</a>
           </div>
         </article>
-        <article class="case-file">
+        <article class="case-file" data-docket data-topics="evolution complexity flagellum" data-source="podcast" data-state="summary">
           <div class="case-meta">
-            <span class="badge">Public draft</span>
+            <span class="badge">Public summary · Needs editorial review</span>
             <span class="badge">Michael Behe</span>
             <span class="badge">Irreducible complexity</span>
             <span class="badge">Molecular machines</span>
           </div>
           <h2>Behe: “Design of Life” and the limits of Neo-Darwinism</h2>
           <p>A public evidence docket for ID the Future episode 2203, separating Axe’s protein-sequence and specified-complexity claims from Behe’s irreducible-complexity and devolution arguments, with evolutionary evidence on bacterial flagella.</p>
+          <p><strong>Key takeaway:</strong> Experiments on particular proteins do not establish the probability of every functional protein, and present-day dependence among parts does not by itself show that a system could not evolve. The episode’s conclusion that these observations demonstrate design is an inference, not a direct experimental result.</p>
           <div class="button-row">
             <a class="button-link primary" href="/dockets/behe-design-of-life/">Open docket</a>
             <a class="button-link secondary" href="/dockets/behe-design-of-life/docket-summary.json">JSON summary</a>
           </div>
         </article>
+      </section>
+      <section class="section" id="organization">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Catalog organization</p>
+            <h2>Browse by source and topic</h2>
+          </div>
+        </div>
+        <div class="grid">
+          <article class="panel"><h3>Articles and essays</h3><p>Reviews of articles, essays and research on evolution and other areas of science.</p></article>
+          <article class="panel"><h3>Broadcasts and public statements</h3><p>Reviews of claims made in interviews, podcasts and other public statements.</p></article>
+          <article class="panel"><h3>Sources and review status</h3><p>Each docket links its claims to relevant evidence and describes its review status. Machine-readable summaries are also available.</p></article>
+        </div>
       </section>
     </main>
 

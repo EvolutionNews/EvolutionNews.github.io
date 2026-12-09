@@ -1,36 +1,36 @@
 {
   "schema": "evolutionnews-actions-status-v1",
-  "generated_at": "2026-12-08T05:00:10Z",
+  "generated_at": "2026-12-09T05:00:11Z",
   "items": {
     "epa-science-advisory-board": {
       "verification": "verified",
-      "checked_at": "2026-12-08T05:00:10Z",
+      "checked_at": "2026-12-09T05:00:11Z",
       "kind": "event",
       "date": "2026-12-07"
     },
     "florida-science-comments": {
       "verification": "verified",
-      "checked_at": "2026-12-08T05:00:11Z",
+      "checked_at": "2026-12-09T05:00:11Z",
       "kind": "comments",
       "opens_on": "2026-11-23",
       "closes_on": "2026-12-14"
     },
     "florida-science-hearing": {
       "verification": "verified",
-      "checked_at": "2026-12-08T05:00:11Z",
+      "checked_at": "2026-12-09T05:00:11Z",
       "kind": "event",
       "date": "2026-12-16"
     },
     "hazardous-waste-permits": {
       "verification": "verified",
-      "checked_at": "2026-12-08T05:00:11Z",
+      "checked_at": "2026-12-09T05:00:11Z",
       "kind": "comments",
       "opens_on": "2026-11-27",
       "closes_on": "2026-12-28"
     },
     "sulfur-dioxide-designations": {
       "verification": "verified",
-      "checked_at": "2026-12-08T05:00:11Z",
+      "checked_at": "2026-12-09T05:00:11Z",
       "kind": "comments",
       "opens_on": "2026-11-23",
       "closes_on": "2026-12-23"
